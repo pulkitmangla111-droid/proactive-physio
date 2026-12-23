@@ -7,7 +7,6 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import SEO from '@/components/SEO';
-import BookingSearch from '@/components/BookingSearch';
 import CTASection from '@/components/CTASection';
 import FAQAccordion from '@/components/FAQAccordion';
 import { locations } from '@/data/locations';
@@ -90,9 +89,9 @@ export default function HomePage() {
                 </span>
               </div>
 
-              <h1 className="mt-5 font-display text-[clamp(1.9rem,7.6vw,2.4rem)] font-bold leading-[1.12] tracking-tight text-white text-balance sm:mt-6 sm:text-5xl lg:text-6xl animate-fade-up">
+              <h1 className="mt-5 max-w-3xl font-display text-[clamp(1.75rem,4.4vw,3.35rem)] font-normal leading-[1.16] tracking-tight text-white text-balance sm:mt-6 sm:text-4xl lg:text-5xl animate-fade-up">
                 Physiotherapy and Movement Care in Delhi, Gurugram &amp; Chandigarh
-                <span className="block bg-gradient-to-r from-teal-400 via-teal-300 to-brand-300 bg-clip-text text-transparent">
+                <span className="block font-normal text-teal-300">
                   Sports, Recovery &amp; Rehabilitation.
                 </span>
               </h1>
@@ -129,8 +128,27 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="lg:col-span-5 animate-fade-up" style={{ animationDelay: '0.4s' }}>
-              <BookingSearch variant="hero" />
+            <div className="lg:col-span-5 animate-fade-up" style={{ animationDelay: '0.25s' }}>
+              <div className="relative mx-auto w-full max-w-xl overflow-hidden rounded-3xl border border-white/15 bg-white/10 shadow-2xl shadow-navy-900/30">
+                <img
+                  src="https://images.pexels.com/photos/20860603/pexels-photo-20860603.jpeg?auto=compress&cs=tinysrgb&w=960&h=1200&fit=crop"
+                  srcSet="https://images.pexels.com/photos/20860603/pexels-photo-20860603.jpeg?auto=compress&cs=tinysrgb&w=640&h=800&fit=crop 640w, https://images.pexels.com/photos/20860603/pexels-photo-20860603.jpeg?auto=compress&cs=tinysrgb&w=960&h=1200&fit=crop 960w"
+                  sizes="(max-width: 1023px) 100vw, 42vw"
+                  alt="Physiotherapist providing hands-on rehabilitation treatment to an athlete"
+                  loading="eager"
+                  decoding="async"
+                  className="aspect-[4/3] w-full object-cover sm:aspect-[5/4] lg:aspect-[4/5]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-900/75 via-transparent to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-7">
+                  <span className="inline-flex rounded-full border border-white/25 bg-navy-900/35 px-3 py-1.5 text-xs font-medium tracking-wide text-white backdrop-blur-sm">
+                    SPORTS PHYSIO · RECOVERY · REHABILITATION
+                  </span>
+                  <p className="mt-3 max-w-sm font-display text-xl font-medium leading-snug text-white sm:text-2xl">
+                    Expert care that keeps you moving.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
