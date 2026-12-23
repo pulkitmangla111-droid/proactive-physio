@@ -6,7 +6,7 @@ const routes = [
   '/locations', '/locations/delhi', '/locations/gurugram', '/locations/chandigarh',
   '/sports', '/sports/cricket', '/sports/football', '/sports/golf', '/sports/tennis', '/sports/kabaddi', '/sports/wrestling', '/sports/hockey',
   '/services', '/pricing', '/services/sports-physiotherapy', '/services/sports-injury-care', '/services/sports-rehabilitation', '/services/sports-taping', '/services/warm-up', '/services/recovery', '/services/geriatric-physiotherapy', '/services/online-physiotherapy-consultation',
-  '/how-it-works', '/for-players', '/for-teams', '/resources', '/faq', '/about', '/contact', '/book', '/privacy-policy', '/terms',
+  '/how-it-works', '/for-players', '/for-teams', '/resources', '/faq', '/about', '/contact', '/book', '/join-our-team', '/privacy-policy', '/terms',
 ];
 
 const routeMeta = {
@@ -16,7 +16,11 @@ const routeMeta = {
   },
   '/pricing': {
     title: 'Physiotherapy Pricing & Packages | ProActive Physio',
-    description: 'Compare indicative physiotherapy session prices, durations and home-visit packages in Delhi, Gurugram and Chandigarh. Final prices and availability are confirmed after enquiry.',
+    description: 'Compare physiotherapy session prices, durations and home-visit packages in Delhi, Gurugram and Chandigarh. Therapist availability is confirmed after enquiry.',
+  },
+  '/join-our-team': {
+    title: 'Join Our Team | Physiotherapist Opportunities | ProActive Physio',
+    description: 'Qualified physiotherapists can connect with ProActive Physio about opportunities in Delhi, Gurugram and Chandigarh. Share your details to get in touch.',
   },
   '/services/sports-physiotherapy': {
     title: 'Sports Physiotherapy in Delhi, Gurugram & Chandigarh | ProActive Physio',
