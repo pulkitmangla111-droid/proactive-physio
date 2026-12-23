@@ -63,7 +63,7 @@ export default function SEO({
     }
     canonical.href = canonicalUrl;
 
-    document.documentElement.lang = 'en';
+    document.documentElement.lang = 'en-IN';
 
     const existing = document.querySelectorAll('script[data-structured-data]');
     existing.forEach((script) => script.remove());
