@@ -10,6 +10,7 @@ import BookingSearch from '@/components/BookingSearch';
 import CTASection from '@/components/CTASection';
 import { sports } from '@/data/sports';
 import { locations } from '@/data/locations';
+import PricingTable from '@/components/PricingTable';
 
 export default function SportPage() {
   const { sport: slug } = useParams<{ sport: string }>();
@@ -138,6 +139,13 @@ export default function SportPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Sports physiotherapy pricing */}
+      <section className="bg-surface-100 py-16 lg:py-20">
+        <div className="container-page">
+          <PricingTable category="Sports Physiotherapy" title={`Sports physiotherapy prices for ${sport.name}`} />
         </div>
       </section>
 

@@ -10,6 +10,8 @@ import { publishedLocations } from '@/data/locations';
 import { sports } from '@/data/sports';
 import { services } from '@/data/services';
 import { locationFaqs } from '@/data/faqs';
+import PricingTable from '@/components/PricingTable';
+import type { PricingCity } from '@/data/pricing';
 
 export default function LocationPage() {
   const { location: slug } = useParams<{ location: string }>();
@@ -126,6 +128,13 @@ export default function LocationPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* City-specific transparent pricing */}
+      <section className="bg-surface-100 py-16 lg:py-20">
+        <div className="container-page">
+          <PricingTable city={loc.slug as PricingCity} title={`Physiotherapy prices in ${loc.name}`} />
         </div>
       </section>
 

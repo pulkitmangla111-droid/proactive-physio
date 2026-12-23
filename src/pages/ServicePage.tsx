@@ -11,6 +11,7 @@ import BookingSearch from '@/components/BookingSearch';
 import CTASection from '@/components/CTASection';
 import { services } from '@/data/services';
 import { locations } from '@/data/locations';
+import PricingTable from '@/components/PricingTable';
 
 const serviceIcons: Record<string, React.ComponentType<{ className?: string; strokeWidth?: number | string }>> = {
   Stethoscope, Bandage, HeartPulse, StretchHorizontal, Flame, BatteryCharging, Accessibility, Video,
@@ -23,6 +24,11 @@ export default function ServicePage() {
   if (!service) return <NotFoundPage />;
 
   const Icon = serviceIcons[service.icon] || Activity;
+  const pricingCategory = service.slug === 'geriatric-physiotherapy'
+    ? 'Geriatric Physiotherapy'
+    : service.slug === 'online-physiotherapy-consultation'
+      ? 'Online Consultation'
+      : 'Sports Physiotherapy';
 
   const canonicalUrl = `https://proactivephysio.in/services/${service.slug}/`;
 
@@ -80,6 +86,8 @@ export default function ServicePage() {
                 {service.name}
               </h2>
               <p className="mt-4 text-base text-ink-light leading-relaxed">{service.description}</p>
+
+              <div className="mt-8"><PricingTable serviceSlug={service.slug === 'geriatric-physiotherapy' || service.slug === 'online-physiotherapy-consultation' || service.slug === 'sports-physiotherapy' ? service.slug : undefined} category={pricingCategory} title={`Prices for ${service.name}`} /></div>
 
               <h3 className="mt-10 font-display text-xl font-bold text-navy-700">What's included</h3>
               <div className="mt-4 grid gap-3 sm:grid-cols-2">

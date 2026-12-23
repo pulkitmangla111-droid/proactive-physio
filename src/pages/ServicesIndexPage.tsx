@@ -4,6 +4,7 @@ import SEO from '@/components/SEO';
 import PageHeader from '@/components/PageHeader';
 import CTASection from '@/components/CTASection';
 import { services } from '@/data/services';
+import PricingTable from '@/components/PricingTable';
 
 const serviceIcons: Record<string, React.ComponentType<{ className?: string; strokeWidth?: number | string }>> = {
   Stethoscope, Bandage, HeartPulse, StretchHorizontal, Flame, BatteryCharging, Accessibility, Video,
@@ -46,6 +47,12 @@ export default function ServicesIndexPage() {
               );
             })}
           </div>
+        </div>
+      </section>
+
+      <section className="bg-surface-100 py-16 lg:py-20">
+        <div className="container-page">
+          <PricingTable title="All service prices by city" />
         </div>
       </section>
 

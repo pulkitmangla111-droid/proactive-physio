@@ -7,7 +7,8 @@ import { sports } from '@/data/sports';
 import { services } from '@/data/services';
 import { locations, locationAreaOptions } from '@/data/locations';
 import { submitEnquiry } from '@/lib/enquiry';
-import { formatINR, getPackagePrice, homeVisitPackages, type PricingCity } from '@/data/pricing';
+import { formatINR, getPackagePrice, homeVisitPackages, type PricingCity, type PricingCategory } from '@/data/pricing';
+import PricingTable from '@/components/PricingTable';
 
 export default function BookPage() {
   const [searchParams] = useSearchParams();
@@ -30,6 +31,13 @@ export default function BookPage() {
   const sport = sports.find((s) => s.slug === sportSlug);
   const service = services.find((s) => s.slug === serviceSlug);
   const loc = locations.find((l) => l.slug === locSlug);
+  const bookingPricingCategory: PricingCategory | undefined = serviceSlug
+    ? serviceSlug === 'geriatric-physiotherapy'
+      ? 'Geriatric Physiotherapy'
+      : serviceSlug === 'online-physiotherapy-consultation'
+        ? 'Online Consultation'
+        : 'Sports Physiotherapy'
+    : undefined;
 
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -287,6 +295,16 @@ export default function BookPage() {
                       {time}
                     </span>
                   )}
+                </div>
+              )}
+
+              {(bookingPricingCategory || ['delhi', 'gurugram', 'chandigarh'].includes(locSlug)) && (
+                <div className="mb-6">
+                  <PricingTable
+                    city={['delhi', 'gurugram', 'chandigarh'].includes(selectedLocation) ? selectedLocation as PricingCity : undefined}
+                    category={bookingPricingCategory}
+                    title={locations.find((item) => item.slug === selectedLocation) ? `Prices for ${locations.find((item) => item.slug === selectedLocation)?.name}` : 'Choose a service and compare prices'}
+                  />
                 </div>
               )}
 

@@ -15,6 +15,7 @@ import { sports } from '@/data/sports';
 import { services } from '@/data/services';
 import { howItWorksSteps, whoCanBook, trustPoints } from '@/data/site';
 import { generalFaqs } from '@/data/faqs';
+import PricingTable from '@/components/PricingTable';
 
 const sportIcons: Record<string, React.ComponentType<{ className?: string; strokeWidth?: number | string }>> = {
   CircleDot, Circle, Disc, Disc3, Octagon, Hexagon, CircleDashed,
@@ -337,6 +338,13 @@ export default function HomePage() {
               );
             })}
           </div>
+        </div>
+      </section>
+
+      {/* Transparent Pricing */}
+      <section className="bg-surface-100 py-16 lg:py-20">
+        <div className="container-page">
+          <PricingTable title="Service prices across all three cities" />
         </div>
       </section>
 
