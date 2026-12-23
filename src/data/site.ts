@@ -15,6 +15,7 @@ export const navLinks: NavLink[] = [
   { label: 'For Teams', href: '/for-teams' },
   { label: 'Resources', href: '/resources' },
   { label: 'FAQ', href: '/faq' },
+  { label: 'Join Our Team', href: '/join-our-team' },
 ];
 
 export const howItWorksSteps = [
@@ -43,7 +44,7 @@ export const howItWorksSteps = [
     step: 4,
     title: 'Receive On-Ground Physiotherapy',
     description:
-      'Your physiotherapist arrives at your venue with everything needed for assessment, treatment and ongoing care. You receive professional physiotherapy where you train and compete.',
+      'Your physiotherapist arrives at your venue with everything needed for an initial review, treatment and ongoing care. You receive professional physiotherapy where you train and compete.',
     icon: 'Activity',
   },
 ];
