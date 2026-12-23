@@ -239,11 +239,11 @@
 }
 
 
-/* Brand-led visual polish: coral and teal are sampled from the ProActive Physio mark. */
+/* Brand colors matched to the ProActive Physio logo. */
 :root {
-  --brand-coral: #ff595f;
-  --brand-teal: #0b91a8;
-  --brand-navy: #0b1f33;
+  --brand-coral: #FF565A;
+  --brand-teal: #1092A9;
+  --brand-navy: #0B1F33;
 }
 
 @media (max-width: 639px) {
