@@ -42,6 +42,9 @@ jobs:
       - name: Prepare canonical route entry points
         run: node scripts/generate-spa-routes.mjs
 
+      - name: Validate SEO output
+        run: npm run validate:seo
+
       - name: Add custom domain
         run: echo "proactivephysio.in" > dist/CNAME
 
