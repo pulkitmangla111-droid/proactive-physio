@@ -159,7 +159,7 @@ function applyMeta(html, route) {
       description: meta.description,
       isPartOf: { '@id': 'https://proactivephysio.in/#website' },
       inLanguage: 'en-IN',
-    })}</script>\\n</head>`);
+    })}</script>\n</head>`);
 }
 
 const source = join(process.cwd(), 'dist', 'index.html');
