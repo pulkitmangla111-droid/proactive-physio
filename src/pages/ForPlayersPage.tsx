@@ -25,7 +25,7 @@ export default function ForPlayersPage() {
         <div className="container-page">
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { icon: ShieldCheck, title: 'Injury Assessment', desc: 'Get a professional assessment of your injury on the ground, with a clear diagnosis and management plan.' },
+              { icon: ShieldCheck, title: 'Injury Review', desc: 'Get a professional review of your injury on the ground, with a clear diagnosis and management plan.' },
               { icon: HeartPulse, title: 'Rehabilitation', desc: 'Structured, phased rehabilitation programmes designed to return you to full performance in your sport.' },
               { icon: Activity, title: 'Taping & Support', desc: 'Professional taping for injury support, joint stability and confidence during training and matches.' },
               { icon: Target, title: 'Sport-Specific Care', desc: 'Physiotherapy tailored to the demands of your sport, your position and your training load.' },
