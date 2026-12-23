@@ -128,7 +128,7 @@ export default function JoinOurTeamPage() {
                   <button type="button" onClick={() => setSubmitted(false)} className="btn-outline mt-6">Submit another application</button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="card" noValidate>
+                <form onSubmit={handleSubmit} className="card">
                   <div>
                     <span className="section-label">Physiotherapist application</span>
                     <h2 className="mt-3 font-display text-2xl font-bold text-navy-700">Tell us about yourself</h2>
