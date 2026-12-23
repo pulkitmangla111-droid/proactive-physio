@@ -301,9 +301,9 @@ export default function BookPage() {
               {(bookingPricingCategory || ['delhi', 'gurugram', 'chandigarh'].includes(locSlug)) && (
                 <div className="mb-6">
                   <PricingTable
-                    city={['delhi', 'gurugram', 'chandigarh'].includes(locSlug) ? locSlug as PricingCity : undefined}
+                    city={['delhi', 'gurugram', 'chandigarh'].includes(selectedLocation) ? selectedLocation as PricingCity : undefined}
                     category={bookingPricingCategory}
-                    title={loc ? `Prices for ${loc.name}` : 'Choose a service and compare prices'}
+                    title={locations.find((item) => item.slug === selectedLocation) ? `Prices for ${locations.find((item) => item.slug === selectedLocation)?.name}` : 'Choose a service and compare prices'}
                   />
                 </div>
               )}
