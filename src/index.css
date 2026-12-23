@@ -44,12 +44,12 @@
   input:focus-visible,
   select:focus-visible,
   textarea:focus-visible {
-    outline: 2px solid theme('colors.teal.400');
+    outline: 2px solid theme('colors.brand.500');
     outline-offset: 3px;
   }
 
   ::selection {
-    @apply bg-teal-500/20 text-navy;
+    @apply bg-brand-500/15 text-navy;
   }
 }
 
@@ -59,7 +59,7 @@
   }
 
   .btn-primary {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold leading-5 text-white shadow-lg shadow-teal-500/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-teal-600 hover:shadow-xl hover:shadow-teal-500/30 active:translate-y-0;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold leading-5 text-white shadow-md shadow-teal-900/15 transition-colors duration-200 hover:bg-teal-700 active:bg-teal-800;
   }
 
   .btn-secondary {
@@ -83,11 +83,11 @@
   }
 
   .section-label {
-    @apply inline-flex items-center gap-2 rounded-full bg-teal-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-teal-700;
+    @apply inline-flex items-center gap-2 rounded-full bg-brand-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-700;
   }
 
   .section-label-dark {
-    @apply inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-teal-300;
+    @apply inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white;
   }
 
   .input-field {
@@ -162,7 +162,7 @@
 @media (max-width: 767px) {
   h1 {
     font-size: clamp(2rem, 9vw, 2.75rem);
-    line-height: 1.08;
+    line-height: 1.12;\n    letter-spacing: -0.035em;
   }
 
   h2 {
@@ -235,5 +235,35 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+
+/* Brand-led visual polish: coral and teal are sampled from the ProActive Physio mark. */
+:root {
+  --brand-coral: #ff595f;
+  --brand-teal: #0b91a8;
+  --brand-navy: #0b1f33;
+}
+
+@media (max-width: 639px) {
+  .container-page {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .section-label,
+  .section-label-dark {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-outline {
+    min-height: 44px;
+    padding: 0.7rem 1rem;
+    font-size: 0.875rem;
   }
 }

@@ -71,7 +71,7 @@ export default function PricingPage() {
             </div>
           </div>
 
-          <div className="mt-4 flex items-center justify-between gap-3 text-sm text-ink-light"><span>{filteredServices.length} services</span><span>Prices for {pricingCities.find((c) => c.slug === city)?.name}</span></div>
+          <div className="mt-4 flex items-center justify-between gap-3 text-sm text-ink-light"><span>{filteredServices.length} services</span><span>Booking city: {pricingCities.find((c) => c.slug === city)?.name} · all three city prices shown below</span></div>
           <div className="mt-4 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {filteredServices.map((service) => (
               <article key={service.id} className="card flex h-full flex-col">
@@ -80,7 +80,18 @@ export default function PricingPage() {
                 <p className="mt-2 flex items-center gap-1.5 text-sm text-ink-light"><Clock3 className="h-4 w-4" />{service.duration} minutes</p>
                 <p className="mt-3 text-sm leading-6 text-ink-light">{service.summary}</p>
                 <ul className="mt-4 space-y-2">{service.includes.map((item) => <li key={item} className="flex gap-2 text-sm text-ink-light"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" />{item}</li>)}</ul>
-                <div className="mt-auto pt-6"><p className="text-xs text-ink-light">Fixed price · {pricingCities.find((c) => c.slug === city)?.name}</p><p className="mt-1 text-3xl font-bold text-navy-700">{formatINR(service.prices[city])}<span className="ml-1 text-sm font-normal text-ink-light">/ session</span></p><Link to={`/book?service=${encodeURIComponent(service.serviceSlug || service.id)}&serviceName=${encodeURIComponent(service.name)}&location=${city}&price=${service.prices[city]}&duration=${service.duration}`} className="btn-primary mt-5 w-full">Request this service <ArrowRight className="h-4 w-4" /></Link></div>
+                <div className="mt-auto pt-6">
+                  <p className="text-xs font-semibold text-ink-light">Fixed price by city · per session</p>
+                  <div className="mt-3 grid grid-cols-3 gap-2">
+                    {pricingCities.map((item) => (
+                      <div key={item.slug} className={`rounded-lg border px-2 py-3 text-center ${item.slug === city ? 'border-teal-300 bg-teal-50' : 'border-surface-200 bg-surface-100'}`}>
+                        <p className="text-[11px] font-medium text-ink-light">{item.name}</p>
+                        <p className="mt-1 text-sm font-bold text-navy-700">{formatINR(service.prices[item.slug])}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <Link to={`/book?service=${encodeURIComponent(service.serviceSlug || service.id)}&serviceName=${encodeURIComponent(service.name)}&location=${city}&price=${service.prices[city]}&duration=${service.duration}`} className="btn-primary mt-5 w-full">Request in {pricingCities.find((c) => c.slug === city)?.name} <ArrowRight className="h-4 w-4" /></Link>
+                </div>
               </article>
             ))}
           </div>
@@ -91,7 +102,7 @@ export default function PricingPage() {
       <section className="bg-surface-100 py-16 lg:py-20">
         <div className="container-page">
           <div className="mx-auto max-w-3xl text-center"><span className="section-label">Multiple-session options</span><h2 className="mt-4 text-3xl font-bold text-navy-700">Home-visit packages</h2><p className="mt-3 text-ink-light">Suggested package structures for care plans recommended by a physiotherapist. Eligibility and final pricing are confirmed before any purchase.</p></div>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">{homeVisitPackages.map((pack) => <article key={pack.id} className="card"><p className="text-sm font-semibold text-teal-700">{pack.sessions} sessions · {pack.validityDays} days validity</p><h3 className="mt-3 text-xl font-bold text-navy-700">{pack.name}</h3><p className="mt-2 text-sm leading-6 text-ink-light">{pack.description}</p><p className="mt-4 text-xs text-ink-light">Package total for {pricingCities.find((c) => c.slug === city)?.name}</p><p className="mt-1 text-2xl font-bold text-navy-700">{formatINR(getPackagePrice(city, pack.sessions, pack.savingsPercent))}</p><p className="mt-1 text-xs text-ink-light">Save {pack.savingsPercent}% off the standard session total; rounded to the nearest ₹50.</p><Link to={`/book?location=${city}&package=${pack.id}`} className="btn-outline mt-5 w-full">Ask about this package <ArrowRight className="h-4 w-4" /></Link></article>)}</div>
+          <div className="mt-8 grid gap-5 md:grid-cols-3">{homeVisitPackages.map((pack) => <article key={pack.id} className="card"><p className="text-sm font-semibold text-teal-700">{pack.sessions} sessions · {pack.validityDays} days validity</p><h3 className="mt-3 text-xl font-bold text-navy-700">{pack.name}</h3><p className="mt-2 text-sm leading-6 text-ink-light">{pack.description}</p><p className="mt-4 text-xs font-semibold text-ink-light">Package total by city</p><div className="mt-3 grid grid-cols-3 gap-2">{pricingCities.map((item) => <div key={item.slug} className={`rounded-lg border px-2 py-3 text-center ${item.slug === city ? 'border-teal-300 bg-teal-50' : 'border-surface-200 bg-surface-100'}`}><p className="text-[11px] font-medium text-ink-light">{item.name}</p><p className="mt-1 text-sm font-bold text-navy-700">{formatINR(getPackagePrice(item.slug, pack.sessions, pack.savingsPercent))}</p></div>)}</div><p className="mt-3 text-xs text-ink-light">Save {pack.savingsPercent}% off the standard session total; rounded to the nearest ₹50.</p><Link to={`/book?location=${city}&package=${pack.id}`} className="btn-outline mt-5 w-full">Ask about {pricingCities.find((c) => c.slug === city)?.name} package <ArrowRight className="h-4 w-4" /></Link></article>)}</div>
         </div>
       </section>
 

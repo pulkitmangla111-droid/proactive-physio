@@ -62,7 +62,7 @@ export default function HomePage() {
       />
 
       {/* Hero */}
-      <section className="relative min-h-screen overflow-hidden bg-navy-700">
+      <section className="relative min-h-[auto] overflow-hidden bg-navy-700 md:min-h-screen">
         <div className="absolute inset-0">
           <img
             src="https://images.pexels.com/photos/34085834/pexels-photo-34085834.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop"
@@ -80,8 +80,8 @@ export default function HomePage() {
         <div className="absolute -right-32 top-20 h-96 w-96 rounded-full bg-teal-500/15 blur-3xl animate-pulse-slow" />
         <div className="absolute -left-32 bottom-20 h-96 w-96 rounded-full bg-brand-500/15 blur-3xl" />
 
-        <div className="container-page relative flex min-h-screen flex-col justify-center pt-20 pb-12">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="container-page relative flex min-h-[auto] flex-col justify-center pt-24 pb-10 md:min-h-screen md:pt-24 md:pb-12">
+          <div className="grid items-center gap-8 md:gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
               <div className="flex items-center gap-3 animate-fade-in">
                 <span className="section-label-dark">
@@ -90,18 +90,18 @@ export default function HomePage() {
                 </span>
               </div>
 
-              <h1 className="mt-6 font-display text-5xl font-extrabold leading-[1.05] text-white sm:text-6xl lg:text-7xl text-balance animate-fade-up">
+              <h1 className="mt-5 font-display text-[clamp(1.9rem,7.6vw,2.4rem)] font-bold leading-[1.12] tracking-tight text-white text-balance sm:mt-6 sm:text-5xl lg:text-6xl animate-fade-up">
                 Physiotherapy and Movement Care in Delhi, Gurugram &amp; Chandigarh
                 <span className="block bg-gradient-to-r from-teal-400 via-teal-300 to-brand-300 bg-clip-text text-transparent">
                   Sports, Recovery &amp; Rehabilitation.
                 </span>
               </h1>
 
-              <p className="mt-6 max-w-xl text-lg text-white/70 text-pretty animate-fade-up" style={{ animationDelay: '0.1s' }}>
-                ProActive Physio brings sports injury assessment, on-ground care and rehabilitation to training venues, with additional support for older adults and online guidance when appropriate. Explore services in Delhi, Gurugram and Chandigarh or book an appointment.
+              <p className="mt-4 max-w-xl text-[0.9375rem] leading-relaxed text-white/85 text-pretty sm:mt-6 sm:text-lg animate-fade-up" style={{ animationDelay: '0.1s' }}>
+                ProActive Physio brings sports injury care, on-ground support and rehabilitation to training venues, with additional support for older adults and online guidance when appropriate. Explore services in Delhi, Gurugram and Chandigarh or book an appointment.
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row animate-fade-up" style={{ animationDelay: '0.2s' }}>
+              <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row animate-fade-up" style={{ animationDelay: '0.2s' }}>
                 <Link to="/book" className="btn-primary group">
                   <CalendarPlus className="h-4 w-4" />
                   Book a Specialized Physiotherapist
@@ -113,7 +113,7 @@ export default function HomePage() {
                 </Link>
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3 animate-fade-up" style={{ animationDelay: '0.3s' }}>
+              <div className="mt-6 flex flex-wrap items-center gap-2.5 sm:mt-8 sm:gap-3 animate-fade-up" style={{ animationDelay: '0.3s' }}>
                 <span className="text-sm text-white/50">Now serving:</span>
                 {locations.map((l) => (
                   <Link
@@ -171,7 +171,7 @@ export default function HomePage() {
                 On-site care for athletes, delivered at your venue.
               </h2>
               <p className="mt-5 text-lg text-ink-light text-pretty">
-                ProActive Physio connects athletes, players, coaches, academies, clubs and teams with qualified physiotherapists for on-site assessment and care at sports grounds, courts, fields and training venues.
+                ProActive Physio connects athletes, players, coaches, academies, clubs and teams with qualified physiotherapists for on-site care and support at sports grounds, courts, fields and training venues.
               </p>
               <p className="mt-4 text-base text-ink-light text-pretty">
                 No clinic visits. No travel. Practical, sport-specific care where you train and compete.
@@ -179,7 +179,7 @@ export default function HomePage() {
 
               <div className="mt-8 grid gap-3 sm:grid-cols-2">
                 {[
-                  'On-ground assessment and treatment',
+                  'On-ground care and treatment',
                   'Sport-specific rehabilitation plans',
                   'Match-day and training cover',
                   'Injury screening and prevention',
@@ -285,7 +285,7 @@ export default function HomePage() {
                   <h3 className="mt-5 font-display text-2xl font-bold text-navy-700">Online Consultation</h3>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-light">Discuss movement concerns online and receive exercise, rehabilitation and follow-up guidance when remote care is appropriate.</p>
                   <div className="mt-5 grid gap-2 text-sm text-navy-700">
-                    {['Online Assessment','Exercise Guidance','Rehabilitation Follow-Up','Personalized Exercise Plans'].map((item) => (
+                    {['Online Consultation','Exercise Guidance','Rehabilitation Follow-Up','Personalized Exercise Plans'].map((item) => (
                       <div key={item} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 flex-shrink-0 text-teal-500" /><span>{item}</span></div>
                     ))}
                   </div>

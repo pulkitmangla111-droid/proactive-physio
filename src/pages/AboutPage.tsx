@@ -32,7 +32,7 @@ export default function AboutPage() {
                 Bringing physiotherapy to where sport happens
               </h2>
               <p className="mt-5 text-base text-ink-light leading-relaxed">
-                ProActive Physio was founded on a simple idea: athletes should not have to travel to a clinic to get professional sports physiotherapy. The best place to assess, treat and rehabilitate a sports injury is often the environment where the sport itself happens — the ground, the court, the field or the training venue.
+                ProActive Physio was founded on a simple idea: athletes should not have to travel to a clinic to get professional sports physiotherapy. The best place to understand, treat and rehabilitate a sports injury is often the environment where the sport itself happens — the ground, the court, the field or the training venue.
               </p>
               <p className="mt-4 text-base text-ink-light leading-relaxed">
                 We connect athletes, players, coaches, academies, clubs and sports teams with qualified physiotherapists who provide professional sports physiotherapy services directly at sports grounds, courts, fields, stadiums, academies and training venues. No clinic visits. No travel. Just professional, sport-specific care — wherever you play.
