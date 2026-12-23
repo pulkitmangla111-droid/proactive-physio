@@ -73,7 +73,7 @@ export default function PricingTable({
                 ))}
                 <td className="py-3 pl-3 text-right">
                   <Link
-                    to={`/book?service=${encodeURIComponent(service.serviceSlug || service.id)}&serviceName=${encodeURIComponent(service.name)}&location=${city || 'delhi'}&price=${service.prices[city || 'delhi']}&duration=${service.duration}`}
+                    to={city ? `/book?service=${encodeURIComponent(service.serviceSlug || service.id)}&serviceName=${encodeURIComponent(service.name)}&location=${city}&price=${service.prices[city]}&duration=${service.duration}` : `/book?service=${encodeURIComponent(service.serviceSlug || service.id)}&serviceName=${encodeURIComponent(service.name)}`}
                     className="whitespace-nowrap text-xs font-semibold text-teal-600 hover:text-teal-700"
                   >
                     Request <ArrowRight className="inline h-3 w-3" />
