@@ -38,7 +38,7 @@ export default function ForTeamsPage() {
               <div className="mt-8 space-y-4">
                 {[
                   { icon: Trophy, title: 'Match-Day Cover', desc: 'On-site physiotherapy cover for matches, tournaments and competitive events.' },
-                  { icon: Calendar, title: 'Training-Session Support', desc: 'Regular physiotherapy presence at training sessions for assessment, taping and injury management.' },
+                  { icon: Calendar, title: 'Training-Session Support', desc: 'Regular physiotherapy presence at training sessions for movement reviews, taping and injury management.' },
                   { icon: ClipboardCheck, title: 'Injury Screening', desc: 'Pre-season and in-season injury screening to identify risk factors and guide prevention.' },
                   { icon: Activity, title: 'Rehabilitation Management', desc: 'Structured, phased rehabilitation programmes for injured players with return-to-play criteria.' },
                 ].map((item) => {

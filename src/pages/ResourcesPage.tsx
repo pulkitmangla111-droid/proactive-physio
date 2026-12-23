@@ -8,7 +8,7 @@ import { services } from '@/data/services';
 
 export default function ResourcesPage() {
   const articles = [
-    { icon: HeartPulse, title: 'Understanding Hamstring Strains in Cricket', desc: 'A guide to hamstring injury assessment, management and return-to-play for cricket players.', tag: 'Cricket' },
+    { icon: HeartPulse, title: 'Understanding Hamstring Strains in Cricket', desc: 'A guide to hamstring injury care, management and return-to-play for cricket players.', tag: 'Cricket' },
     { icon: Activity, title: 'The FIFA 11+ Warm-Up Programme Explained', desc: 'How evidence-based warm-up programmes reduce injury rates in football.', tag: 'Football' },
     { icon: StretchHorizontal, title: 'Sports Taping: When and Why It Helps', desc: 'A practical overview of rigid and kinesiology taping for injury support.', tag: 'General' },
     { icon: Flame, title: 'Building an Effective Pre-Match Warm-Up', desc: 'Key principles of warm-up design across different sports.', tag: 'General' },

@@ -98,7 +98,7 @@ export default function HomePage() {
               </h1>
 
               <p className="mt-6 max-w-xl text-lg text-white/70 text-pretty animate-fade-up" style={{ animationDelay: '0.1s' }}>
-                ProActive Physio brings sports injury assessment, on-ground care and rehabilitation to training venues, with additional support for older adults and online guidance when appropriate. Explore services in Delhi, Gurugram and Chandigarh or book an appointment.
+                ProActive Physio brings sports injury care, on-ground support and rehabilitation to training venues, with additional support for older adults and online guidance when appropriate. Explore services in Delhi, Gurugram and Chandigarh or book an appointment.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row animate-fade-up" style={{ animationDelay: '0.2s' }}>
@@ -171,7 +171,7 @@ export default function HomePage() {
                 On-site care for athletes, delivered at your venue.
               </h2>
               <p className="mt-5 text-lg text-ink-light text-pretty">
-                ProActive Physio connects athletes, players, coaches, academies, clubs and teams with qualified physiotherapists for on-site assessment and care at sports grounds, courts, fields and training venues.
+                ProActive Physio connects athletes, players, coaches, academies, clubs and teams with qualified physiotherapists for on-site care and support at sports grounds, courts, fields and training venues.
               </p>
               <p className="mt-4 text-base text-ink-light text-pretty">
                 No clinic visits. No travel. Practical, sport-specific care where you train and compete.
@@ -179,7 +179,7 @@ export default function HomePage() {
 
               <div className="mt-8 grid gap-3 sm:grid-cols-2">
                 {[
-                  'On-ground assessment and treatment',
+                  'On-ground care and treatment',
                   'Sport-specific rehabilitation plans',
                   'Match-day and training cover',
                   'Injury screening and prevention',
@@ -285,7 +285,7 @@ export default function HomePage() {
                   <h3 className="mt-5 font-display text-2xl font-bold text-navy-700">Online Consultation</h3>
                   <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-light">Discuss movement concerns online and receive exercise, rehabilitation and follow-up guidance when remote care is appropriate.</p>
                   <div className="mt-5 grid gap-2 text-sm text-navy-700">
-                    {['Online Assessment','Exercise Guidance','Rehabilitation Follow-Up','Personalized Exercise Plans'].map((item) => (
+                    {['Online Consultation','Exercise Guidance','Rehabilitation Follow-Up','Personalized Exercise Plans'].map((item) => (
                       <div key={item} className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 flex-shrink-0 text-teal-500" /><span>{item}</span></div>
                     ))}
                   </div>

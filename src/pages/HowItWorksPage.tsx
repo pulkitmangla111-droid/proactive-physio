@@ -41,9 +41,9 @@ const steps = [
     icon: Activity,
     step: '4',
     title: 'Receive On-Ground Physiotherapy',
-    description: 'Your physiotherapist arrives at your venue with everything needed for assessment, treatment and ongoing care. You receive professional physiotherapy where you train and compete.',
+    description: 'Your physiotherapist arrives at your venue with everything needed for an initial review, treatment and ongoing care. You receive professional physiotherapy where you train and compete.',
     details: [
-      'Assessment, hands-on treatment and a clear management plan',
+      'A care review, hands-on treatment and a clear management plan',
       'Sport-specific rehabilitation and return-to-play guidance',
       'Ongoing monitoring and progression across your training week',
     ],
@@ -123,7 +123,7 @@ export default function HowItWorksPage() {
           <div className="mt-10 grid gap-6 sm:grid-cols-3">
             {[
               { icon: MapPin, title: 'No Travel Required', desc: 'Your physiotherapist comes to your training venue — saving time and keeping you in your sporting environment.' },
-              { icon: ShieldCheck, title: 'Sport-Specific Context', desc: 'Treatment in your actual training environment means better assessment and more relevant rehabilitation.' },
+              { icon: ShieldCheck, title: 'Sport-Specific Context', desc: 'Treatment in your actual training environment means better movement insights and more relevant rehabilitation.' },
               { icon: Clock, title: 'Fits Your Schedule', desc: 'Book around your training and match schedule, not around clinic opening hours.' },
             ].map((item) => {
               const Icon = item.icon;
