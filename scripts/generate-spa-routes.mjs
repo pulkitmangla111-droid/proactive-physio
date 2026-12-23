@@ -46,6 +46,46 @@ const routeMeta = {
     title: 'Physiotherapy FAQs | ProActive Physio',
     description: 'Find answers about sports physiotherapy, geriatric physiotherapy, online consultations, bookings and service areas.',
   },
+  '/services': {
+    title: 'Sports & Specialized Physiotherapy Services | ProActive Physio',
+    description: 'Explore sports physiotherapy, geriatric physiotherapy and online physiotherapy consultation with ProActive Physio across Delhi, Gurugram and Chandigarh.',
+  },
+  '/locations': {
+    title: 'Sports Physiotherapy Locations | ProActive Physio',
+    description: 'Find ProActive Physio services in Delhi, Gurugram and Chandigarh, including physiotherapy at home and sports training venues.',
+  },
+  '/sports': {
+    title: 'Sport-Specific Physiotherapy | ProActive Physio',
+    description: 'Sports physiotherapy for cricket, football, golf, tennis, kabaddi, wrestling and hockey, with injury care and rehabilitation support.',
+  },
+  '/about': {
+    title: 'About ProActive Physio | Sports Physiotherapy at Your Ground',
+    description: 'ProActive Physio connects athletes, families, academies, clubs and sports teams with physiotherapy support in Delhi, Gurugram and Chandigarh.',
+  },
+  '/how-it-works': {
+    title: 'How It Works | ProActive Physio',
+    description: 'Learn how to book sports physiotherapy at your venue in Delhi, Gurugram or Chandigarh, from selecting a service to your session.',
+  },
+  '/for-players': {
+    title: 'Sports Physiotherapy for Players & Athletes | ProActive Physio',
+    description: 'Individual athletes can enquire about sports physiotherapy at their training venue, including injury care, rehabilitation, taping and recovery.',
+  },
+  '/for-teams': {
+    title: 'Sports Physiotherapy for Teams & Academies | ProActive Physio',
+    description: 'Physiotherapy support for sports teams, clubs and academies, including match-day cover, training support and rehabilitation enquiries.',
+  },
+  '/resources': {
+    title: 'Sports Physiotherapy Resources & Guides | ProActive Physio',
+    description: 'Explore educational resources on sports physiotherapy, injury prevention, warm-up, taping and rehabilitation from ProActive Physio.',
+  },
+  '/privacy-policy': {
+    title: 'Privacy Policy | ProActive Physio',
+    description: 'Read how ProActive Physio handles information shared through website enquiries and booking requests.',
+  },
+  '/terms': {
+    title: 'Website Terms & Conditions | ProActive Physio',
+    description: 'Review the terms and conditions for using the ProActive Physio website and submitting service enquiries.',
+  },
 };
 
 const cityNames = { delhi: 'Delhi', gurugram: 'Gurugram', chandigarh: 'Chandigarh' };
@@ -109,7 +149,17 @@ function applyMeta(html, route) {
     .replace(/<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${canonical}" />`)
     .replace(/<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${meta.title}" />`)
     .replace(/<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${meta.description}" />`)
-    .replace(/<meta name="twitter:url" content="[^"]*" \/>/, `<meta name="twitter:url" content="${canonical}" />`);
+    .replace(/<meta name="twitter:url" content="[^"]*" \/>/, `<meta name="twitter:url" content="${canonical}" />`)
+    .replace('</head>', `<script type="application/ld+json" data-route-structured-data="true">${JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: meta.title,
+      description: meta.description,
+      isPartOf: { '@id': 'https://proactivephysio.in/#website' },
+      inLanguage: 'en-IN',
+    })}</script>\\n</head>`);
 }
 
 const source = join(process.cwd(), 'dist', 'index.html');
