@@ -6,7 +6,7 @@ const routes = [
   '/locations', '/locations/delhi', '/locations/gurugram', '/locations/chandigarh',
   '/sports', '/sports/cricket', '/sports/football', '/sports/golf', '/sports/tennis', '/sports/kabaddi', '/sports/wrestling', '/sports/hockey',
   '/services', '/pricing', '/services/sports-physiotherapy', '/services/sports-injury-care', '/services/sports-rehabilitation', '/services/sports-taping', '/services/warm-up', '/services/recovery', '/services/geriatric-physiotherapy', '/services/online-physiotherapy-consultation',
-  '/how-it-works', '/for-players', '/for-teams', '/resources', '/faq', '/about', '/contact', '/book', '/privacy-policy', '/terms',
+  '/how-it-works', '/for-players', '/for-teams', '/resources', '/faq', '/about', '/contact', '/join-our-team', '/book', '/privacy-policy', '/terms',
 ];
 
 const routeMeta = {
@@ -33,6 +33,10 @@ const routeMeta = {
   '/contact': {
     title: 'Contact ProActive Physio | Physiotherapy Services',
     description: 'Contact ProActive Physio for sports, geriatric and online physiotherapy services in Delhi, Gurugram and Chandigarh.',
+  },
+  '/join-our-team': {
+    title: 'Join Our Team | Physiotherapist Opportunities | ProActive Physio',
+    description: 'Qualified physiotherapists can share their qualifications, specialization and experience to explore opportunities with ProActive Physio.',
   },
   '/book': {
     title: 'Book a Physiotherapist | ProActive Physio',

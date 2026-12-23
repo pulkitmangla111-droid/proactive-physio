@@ -78,6 +78,7 @@ export default function Footer() {
             <ul className="space-y-2.5">
               <li><Link to="/about" className="text-sm leading-5 text-white/60 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">About</Link></li>
               <li><Link to="/contact" className="text-sm leading-5 text-white/60 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">Contact</Link></li>
+              <li><Link to="/join-our-team" className="text-sm font-semibold leading-5 text-teal-300 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">Join Our Team</Link></li>
               <li><Link to="/faq" className="text-sm leading-5 text-white/60 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">FAQs</Link></li>
               <li><Link to="/pricing" className="text-sm leading-5 text-white/60 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">Pricing &amp; Packages</Link></li>
               <li><Link to="/resources" className="text-sm leading-5 text-white/60 transition-colors hover:text-white focus:outline-none focus:ring-2 focus:ring-teal-300/60">Resources</Link></li>
