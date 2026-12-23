@@ -26,9 +26,9 @@ export default function PricingTable({
     if (category) return service.category === category;
     return true;
   });
-  const visibleCities = city
-    ? pricingCities.filter((item) => item.slug === city)
-    : pricingCities;
+  // Always show all published city prices so visitors can compare locations
+  // without needing to change the selected city first.
+  const visibleCities = pricingCities;
 
   if (rows.length === 0) return null;
 
@@ -39,7 +39,7 @@ export default function PricingTable({
           <span className="section-label">Transparent pricing</span>
           <h2 className="mt-2 font-display text-xl font-bold text-navy-700">{title}</h2>
           <p className="mt-1 text-sm text-ink-light">
-            Prices are shown in INR and vary only by the selected city and listed service.
+            Compare transparent prices in Delhi, Gurugram and Chandigarh.
           </p>
         </div>
         <Link to="/pricing" className="inline-flex items-center gap-1 text-sm font-semibold text-teal-600 hover:text-teal-700">
