@@ -171,6 +171,7 @@ for (const route of routes) {
   const html = applyMeta(readFileSync(destination, 'utf8'), route).replace(/\s*<noscript data-homepage-seo-fallback="true">[\s\S]*?<\/noscript>/, '');
   writeFileSync(destination, html);
 }
+writeFileSync(source, applyMeta(readFileSync(source, 'utf8'), '/'));
 cpSync(source, join(process.cwd(), 'dist', '404.html'));
 const notFound = join(process.cwd(), 'dist', '404.html');
 writeFileSync(notFound, applyMeta(readFileSync(notFound, 'utf8'), '/404'));
